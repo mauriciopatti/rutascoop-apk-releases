@@ -1,7 +1,7 @@
 {
-  "latest_version_code": 14,
-  "latest_version_name": "1.4.4",
+  "latest_version_code": 15,
+  "latest_version_name": "1.4.5",
   "min_version_code": 9,
-  "apk_url": "https://github.com/mauriciopatti/rutascoop-apk-releases/releases/download/v1.4.4/rutas-coop-1.4.4-14-release.apk",
-  "notas": "Reanudaciones fuera de ruta arriba del tablero. Facturas de la suspension. En la guardia: boton para ir al domicilio y 'No se reanuda' con motivo, que no cierra el item."
+  "apk_url": "https://github.com/mauriciopatti/rutascoop-apk-releases/releases/download/v1.4.5/rutas-coop-1.4.5-15-release.apk",
+  "notas": "Contador de 24 h por orden de reconexion: cuanto falta, en ambar faltando 6 h y en rojo si vencio. El aviso push abre la orden que corresponde y ya no se apilan. Al reanudar, el item sale de todas las pantallas."
 }
