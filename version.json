@@ -1,7 +1,7 @@
 {
-  "latest_version_code": 15,
-  "latest_version_name": "1.4.5",
+  "latest_version_code": 16,
+  "latest_version_name": "1.4.6",
   "min_version_code": 9,
-  "apk_url": "https://github.com/mauriciopatti/rutascoop-apk-releases/releases/download/v1.4.5/rutas-coop-1.4.5-15-release.apk",
-  "notas": "Contador de 24 h por orden de reconexion: cuanto falta, en ambar faltando 6 h y en rojo si vencio. El aviso push abre la orden que corresponde y ya no se apilan. Al reanudar, el item sale de todas las pantallas."
+  "apk_url": "https://github.com/mauriciopatti/rutascoop-apk-releases/releases/download/v1.4.6/rutas-coop-1.4.6-16-release.apk",
+  "notas": "Ya no hay que escribir usuario y clave despues de cada actualizacion: la sesion se mantiene. Inicio vuelve a ser un resumen, sin la lista de reanudaciones fuera de ruta que tapaba el tablero, y su contador de ordenes ahora las cuenta todas. El reloj de vencimiento queda en Trabajo, sobre cada orden."
 }
