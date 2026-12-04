@@ -1,7 +1,7 @@
 {
-  "latest_version_code": 16,
-  "latest_version_name": "1.4.6",
+  "latest_version_code": 17,
+  "latest_version_name": "1.4.7",
   "min_version_code": 9,
-  "apk_url": "https://github.com/mauriciopatti/rutascoop-apk-releases/releases/download/v1.4.6/rutas-coop-1.4.6-16-release.apk",
-  "notas": "Ya no hay que escribir usuario y clave despues de cada actualizacion: la sesion se mantiene. Inicio vuelve a ser un resumen, sin la lista de reanudaciones fuera de ruta que tapaba el tablero, y su contador de ordenes ahora las cuenta todas. El reloj de vencimiento queda en Trabajo, sobre cada orden."
+  "apk_url": "https://github.com/mauriciopatti/rutascoop-apk-releases/releases/download/v1.4.7/rutas-coop-1.4.7-17-release.apk",
+  "notas": "El plazo de cada reanudacion ahora se ve: una barra que se llena con lo que va corrido de las 24 h, cuanto falta arriba a la derecha y la hora de vencimiento abajo. Verde mientras sobra tiempo, amarillo cuando falta poco, rojo si ya vencio. Al abrir la orden aparece el mismo aviso arriba. Las ordenes sin plazo dicen 'sin plazo' en gris, nunca en rojo."
 }
